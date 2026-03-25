@@ -1,0 +1,74 @@
+:root {
+  /* Light Mode (default) */
+  --bg-color: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  --clock-bg: #ffffff;
+  --text-color: #111;
+  --border-color: #ffffff;
+  --glow: #00ffaa;
+}
+
+/* Dark Mode */
+.dark {
+  --bg-color: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  --clock-bg: #0d0d0d;
+  --text-color: #ffffff;
+  --border-color: #e0e0e0;
+  --glow: #00ffcc;
+}
+
+/* Body */
+body {
+  background: var(--bg-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  transition: 0.4s ease;
+}
+
+/* Clock */
+#clock {
+  font-family: 'Courier New', monospace;
+  font-size: 56px;
+  color: var(--text-color);
+
+  background: var(--clock-bg);
+  border: 6px solid var(--border-color);
+
+  box-shadow:
+    0 0 0 4px #b8c6db,
+    6px 6px 0 #888,
+    12px 12px 0 #555;
+
+  padding: 30px 50px;
+  text-align: center;
+
+  text-shadow:
+    0 0 5px var(--glow),
+    0 0 10px var(--glow),
+    0 0 20px var(--glow);
+
+  border-radius: 4px;
+  transition: 0.3s ease;  
+}
+
+/* Toggle Button */
+button {
+  margin-bottom: 20px;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+
+  background: #222;
+  color: #fff;
+
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.8;
+}
